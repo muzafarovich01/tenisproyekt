@@ -33,12 +33,6 @@ function App() {
             <br />
             имени М.А. Пасечникова
           </h1>
-          <div className="video-button">
-            <div className="play-icon">
-              <i className="fas fa-play"></i>
-            </div>
-            <span>Посмотрите видео о нашем клубе</span>
-          </div>
         </div>
       </section>
 
